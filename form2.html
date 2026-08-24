@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darwin-Real-Estate</title>
+    <link rel="stylesheet" href="./css.css" />
+  </head>
+  <body>
+
+<nav>
+      <div class="logo">
+         <img src="./drwlogo.png" alt="">
+       
+      </div>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./production2.html">Product</a></li>
+        <li><a href="./call.html">Call Us</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+        <li><a href="./form2.html" class="btn">Sign In</a></li>
+      </ul>
+    </nav>
+
+    <section class="luxury-login-container">
+  <!-- Left Side: Visual Mansion Branding Screen -->
+  <div class="login-visual-side">
+    <img src="./luxury.jfif" alt="Luxury Estate Entry" class="login-bg-img">
+    <div class="visual-text-overlay">
+      <span class="visual-subtitle">Portal Access</span>
+      <h2 class="visual-title">Unlock Premium Estates</h2>
+      <p class="visual-description">Sign in to view off-market properties, save architectural favorites, and access VIP concierge services.</p>
+    </div>
+  </div>
+
+  <!-- Right Side: Clean Form Card Side -->
+  <div class="login-form-side">
+    <div class="form-wrapper">
+      <div class="form-header">
+        <h1 class="form-title">Welcome Back</h1>
+        <p class="form-subtitle">Enter your credentials to manage your portfolio</p>
+      </div>
+
+      <form action="#" method="POST" class="auth-form">
+        <!-- Email Input Group -->
+        <div class="input-group">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="name@luxuryestate.com" required class="form-input">
+        </div>
+
+        <!-- Password Input Group -->
+        <div class="input-group">
+          <div class="label-wrapper">
+            <label for="password" class="form-label">Password</label>
+            <a href="#forgot" class="forgot-link">Forgot password?</a>
+          </div>
+          <input type="password" id="password" name="password" placeholder="••••••••" required class="form-input">
+        </div>
+
+        <!-- Remember Me Checkbox -->
+        <div class="remember-me-group">
+          <input type="checkbox" id="remember" name="remember" class="form-checkbox">
+          <label for="remember" class="checkbox-label">Keep me signed in for 30 days</label>
+        </div>
+
+        <!-- Action Button -->
+        <button type="submit" class="submit-btn">Access Portfolio</button>
+      </form>
+
+      <!-- Footer Context Options -->
+      <div class="form-footer">
+        <p>New to our elite circle? <a href="#register" class="register-link">Apply for membership</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Layout Setup & Resets */
+  .luxury-login-container {
+    display: flex;
+    min-height: 100vh;
+    background: #0f141c; /* Keeps brand consistency with homepage */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #fff;
+    box-sizing: border-box;
+  }
+
+  /* Left Panel: Luxury Imagery Panel styling */
+  .login-visual-side {
+    position: relative;
+    flex: 1;
+    display: block;
+    overflow: hidden;
+  }
+
+  .login-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .visual-text-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 60px;
+    background: linear-gradient(to top, rgba(15,20,28,0.95) 40%, rgba(15,20,28,0.4) 70%, transparent);
+  }
+
+  .visual-subtitle {
+    color: #b7791f; /* Gold accent */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .visual-title {
+    font-size: 32px;
+    margin: 8px 0;
+    font-weight: 700;
+  }
+
+  .visual-description {
+    color: #cbd5e0;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 500px;
+    margin: 0;
+  }
+
+  /* Right Panel: Functional Sign In Wrapper */
+  .login-form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background: #111622;
+  }
+
+  .form-wrapper {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .form-header {
+    margin-bottom: 32px;
+  }
+
+  .form-title {
+    font-size: 32px;
+    margin: 0 0 8px 0;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+
+  .form-subtitle {
+    color: #a0aec0;
+    font-size: 14px;
+    margin: 0;
+  }
+
+  /* Input Layout Form Architectures */
+  .auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .label-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .form-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #e2e8f0;
+  }
+
+  .forgot-link {
+    font-size: 12px;
+    color: #b7791f;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .forgot-link:hover {
+    color: #d69e2e;
+    text-decoration: underline;
+  }
+
+  .form-input {
+    background: #1a202c;
+    border: 1px solid #2d3748;
+    color: #fff;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+
+  .form-input:focus {
+    border-color: #b7791f;
+    box-shadow: 0 0 0 2px rgba(183, 121, 31, 0.2);
+  }
+
+  /* Checkbox Utility Settings */
+  .remember-me-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 4px 0;
+  }
+
+  .form-checkbox {
+    accent-color: #b7791f;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+  }
+
+  .checkbox-label {
+    font-size: 13px;
+    color: #a0aec0;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  /* Premium Submit Interactive Buttons */
+  .submit-btn {
+    background: #b7791f;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: backgroun 0.3s ease;
+    margin-top: 10px;
+  }
+
+  .submit-btn:hover {
+    background: #d69e2e;
+  }
+
+  /* Form Footnotes link templates */
+  .form-footer {
+    text-align: center;
+    margin-top: 32px;
+    font-size: 14px;
+    color: #a0aec0;
+  }
+
+  .register-link {
+    color: #b7791f;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .register-link:hover {
+    text-decoration: underline;
+  }
+
+  /* Responsive Device Layout Changes */
+  @media (max-width: 900px) {
+    .login-visual-side {
+      display: none; /* Auto-hides imagery side completely on smaller touch mobile screens */
+    }
+    .login-form-side {
+      padding: 24px;
+    }
+  }
+</style>
+
+  
+<!-- Elfsight AI Chatbot | Untitled AI Chatbot -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-271998be-26d8-4203-9def-3c39915a011d" data-elfsight-app-lazy></div>
+<!-- Elfsight Website Translator | Untitled Website Translator -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-69aae969-16c3-4c87-a3a6-d3bba503ec4b" data-elfsight-app-lazy></div>
+
+  </body>
+</html>

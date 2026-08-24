@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Darwin-Real-Estates</title>
+    <!-- Inline Base Reset and Styling Elements -->
+    <style>
+      /* Global Layout Systems */
+      body {
+        margin: 0;
+        padding: 0;
+        background: #0f141c;
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        color: #fff;
+      }
+
+      /* Premium Navigation Top Bar */
+      .luxury-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background:white;
+        border-bottom: 1px solid #1a202c;
+      }
+
+      .logo img {
+        width: 100px;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+      }
+
+      .nav-links a {
+        color: black;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 500;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover, .nav-links a.active {
+        color: #b7791f;
+      }
+
+      /* Premium Inline Call Us Action Badge */
+      .luxury-call-badge {
+        background: linear-gradient(135deg, #b7791f, #9c6214);
+        color: #ffffff !important;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        padding: 10px 20px;
+        border-radius: 30px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 4px 15px rgba(183, 121, 31, 0.3);
+        transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+
+      .luxury-call-badge:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(183, 121, 31, 0.5);
+        background: linear-gradient(135deg, #cf8d2b, #b7791f);
+      }
+
+      .btn-signin {
+        border: 1px solid #b7791f;
+        padding: 8px 18px;
+        border-radius: 6px;
+        color: #b7791f !important;
+      }
+
+      .btn-signin:hover {
+        background: #b7791f;
+        color: #fff !important;
+      }
+
+      /* Core Contact Module Layout Grid */
+      .contact-section {
+        padding: 80px 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: calc(100vh - 200px);
+        box-sizing: border-box;
+      }
+
+      .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        max-width: 1100px;
+        width: 100%;
+      }
+
+      /* Left Side Copy Layout */
+      .info-subtitle {
+        color: #b7791f;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .info-title {
+        font-size: 38px;
+        margin: 12px 0;
+        font-weight: 700;
+      }
+
+      .info-description {
+        color: #a0aec0;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 40px;
+      }
+
+      .contact-methods {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        margin-bottom: 40px;
+      }
+
+      .method-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .method-icon {
+        font-size: 24px;
+        background: #1a202c;
+        padding: 12px;
+        border-radius: 50px;
+        width: 25px;
+        height: 25px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #2d3748;
+      }
+
+      .method-item h4 {
+        margin: 0 0 4px 0;
+        font-size: 14px;
+        color: #a0aec0;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .phone-link {
+        font-size: 22px;
+        font-weight: 700;
+        color: #fff;
+        text-decoration: none;
+        transition: color 0.3s ease;
+      }
+
+      .phone-link:hover {
+        color: #b7791f;
+      }
+
+      .method-item p {
+        margin: 0;
+        font-size: 16px;
+        color: #fff;
+      }
+
+      /* Right Side Form Module */
+      .form-card {
+        background: #0b0e14;
+        border: 1px solid #1a202c;
+        padding: 40px;
+        border-radius: 16px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      }
+
+      .form-card h3 {
+        margin: 0 0 8px 0;
+        font-size: 24px;
+      }
+
+      .form-card p {
+        color: #a0aec0;
+        font-size: 14px;
+        margin: 0 0 30px 0;
+      }
+
+      .luxury-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .input-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .input-group label {
+        font-size: 13px;
+        color: #a0aec0;
+        font-weight: 500;
+      }
+
+      .input-group input, .input-group select {
+        background: #1a202c;
+        border: 1px solid #2d3748;
+        padding: 12px;
+        border-radius: 6px;
+        color: #fff;
+        font-size: 15px;
+        outline: none;
+        transition: border-color 0.3s ease;
+      }
+
+      .input-group input:focus, .input-group select:focus {
+        border-color: #b7791f;
+      }
+
+      .submit-form-btn {
+        background: #1a202c;
+        color: #fff;
+        border: 1px solid #2d3748;
+        padding: 14px;
+        font-size: 15px;
+        font-weight: 600;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: 10px;
+      }
+
+      .submit-form-btn:hover {
+        background: #b7791f;
+        border-color: #b7791f;
+      }
+
+      /* Premium Footer Design Base */
+      footer {
+        background: #0b0e14;
+        padding: 50px 20px;
+        text-align: center;
+        border-top: 1px solid #1a202c;
+      }
+
+      footer h2 {
+        font-size: 22px;
+        letter-spacing: 3px;
+        margin-bottom: 12px;
+        font-weight: 700;
+      }
+
+      footer h2 span {
+        color: #b7791f;
+      }
+
+      footer p {
+        color: #a0aec0;
+        font-size: 14px;
+        margin: 6px 0;
+      }
+
+      /* Mobile Layout Engine Overlay */
+      @media (max-width: 768px) {
+        .luxury-nav {
+          flex-direction: column;
+          gap: 15px;
+          padding: 20px;
+        }
+        .nav-links {
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 15px;
+        }
+        .contact-section {
+          padding: 40px 20px;
+        }
+        .contact-container {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .form-card {
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Top Level Header Bar -->
+    <nav class="luxury-nav">
+      <div class="logo">
+         <img src="./drwlogo.png" alt="Darwin Estates Logo">
+      </div>
+      <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./production2.html">Products</a></li>
+        <li><a href="tel:+234907345321" class="luxury-call-badge">📞 Call Us:+0907 345 321 </a></li>
+        <li><a href="./contact.html" >Contact Us</a></li>
+        <li><a href="./form2.html" class="btn">Sign In</a></li>
+      </ul>
+    </nav>
+<!-- Elfsight Website Translator | Untitled Website Translator -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-69aae969-16c3-4c87-a3a6-d3bba503ec4b" data-elfsight-app-lazy></div>
+
+
+<!-- Elfsight AI Chatbot | Untitled AI Chatbot -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-271998be-26d8-4203-9def-3c39915a011d" data-elfsight-app-lazy></div>
+
+    <!-- Third-Party Widgets Scripts Hook -->
+    <script src="https://elfsightcdn.com" async></script>
+    <div class="elfsight-app-69aae969-16c3-4c87-a3a6-d3bba503ec4b" data-elfsight-app-lazy></div>
+    <div class="elfsight-app-271998be-26d8-4203-9def-3c39915a011d" data-elfsight-app-lazy></div>
+
+    <!-- Main Module Display Area -->
+    <section class="contact-section">
+      <div class="contact-container">
+        
+        <!-- Left Column: Private Line Options -->
+        <div class="info-card">
+          <span class="info-subtitle">24/7 Premium Concierge</span>
+          <h1 class="info-title">Let's Talk Strategy</h1>
+          <p class="info-description">Connect with our private brokers to acquire or list the world's most prestigious estates.</p>
+          
+          <div class="contact-methods">
+            <div class="method-item">
+              <span class="method-icon">📞</span>
+              <div>
+                <h4>Direct Phone Line</h4>
+                <a href="tel:+234907345321" class="phone-link">0907345321</a>
+              </div>
+            </div>
+            
+            <div class="method-item">
+              <span class="method-icon">⏰</span>
+              <div>
+                <h4>Brokerage Hours</h4>
+                <p>Monday – Sunday: 8:00 AM – 10:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Drop Request Form -->
+        <div class="form-card">
+          <h3>Inquire Privately</h3>
+          <p>Leave a message and an estate agent will review your request instantly.</p>
+          
+          <form action="#" method="POST" class="luxury-form">
+            <div class="input-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            
+            <div class="input-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="08000000000" required>
+            </div>
+
+            <div class="input-group">
+              <label for="interest">Property of Interest</label>
+              <select id="interest">
+                <option value="general">General Consultation</option>
+                <option value="bel-air">The Grand Bel-Air Estate</option>
+                <option value="oasis">The Minimalist Oasis</option>
+                <option value="sunset">Sunset Ridge Villa</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-form-btn">Submit Request</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bottom Footer Layout -->
+    <footer>
+    <footer id="contact">
+
+        <h2>DARWIN<span>ESTATES</span></h2>
+
+        <p>
+            Premium Mansions • Luxury Homes • Exceptional Living
+        </p>
+
+        <p>
+            © 2026 Darwin Estates. All Rights Reserved.
+        </p>
+
+    </footer>

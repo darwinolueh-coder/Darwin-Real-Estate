@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darwin-Real-Estate</title>
+    <link rel="stylesheet" href="./css.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="logo">
+         <img src="./drwlogo.png" alt="">
+       
+      </div>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./production2.html">Product</a></li>
+        <li><a href="call.html">Call Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="form2.html" class="btn">Sign In</a></li>
+      </ul>
+    </nav>
+
+
+<!-- Elfsight Website Translator | Untitled Website Translator -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-69aae969-16c3-4c87-a3a6-d3bba503ec4b" data-elfsight-app-lazy></div>
+
+
+<!-- Elfsight AI Chatbot | Untitled AI Chatbot -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-271998be-26d8-4203-9def-3c39915a011d" data-elfsight-app-lazy></div>
+    
+<section class="luxury-homepage-hero">
+  <!-- Hero Heading Content -->
+  <div class="hero-header-content">
+    <span class="hero-subtitle">Exclusive Living</span>
+    <h1 class="hero-title">Find Your Dream Mansion</h1>
+    <p class="hero-description">Explore the world’s most prestigious estates and architectural masterpieces.</p>
+  </div>
+
+  <!-- Responsive Mansion Grid -->
+  <div class="mansion-grid">
+    
+    <!-- Card 1 -->
+    <div class="mansion-card">
+      <img src="./gba.jfif" alt="Luxury Mansion" class="mansion-img">
+      <div class="mansion-overlay-card">
+        <span class="mansion-tag">Exclusive</span>
+        <span class="mansion-price">$12,500,000</span>
+        <h3 class="mansion-title">The Grand Bel-Air Estate</h3>
+        <p class="mansion-location">Bel Air, Los Angeles, CA</p>
+        <div class="mansion-details">
+          <span>🛏️ 7 Beds</span>
+          <span>🛁 9 Baths</span>
+          <span>📐 14,200 sqft</span>
+        </div>
+        <a href="#view" class="mansion-btn">Explore Estate</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="mansion-card">
+      <img src="./tmo.jfif" alt="Modern Mansion" class="mansion-img">
+      <div class="mansion-overlay-card">
+        <span class="mansion-tag">New Listing</span>
+        <span class="mansion-price">$9,800,000</span>
+        <h3 class="mansion-title">The Minimalist Oasis</h3>
+        <p class="mansion-location">Miami Beach, FL</p>
+        <div class="mansion-details">
+          <span>🛏️ 5 Beds</span>
+          <span>🛁 6 Baths</span>
+          <span>📐 9,500 sqft</span>
+        </div>
+        <a href="#view" class="mansion-btn">Explore Estate</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="mansion-card">
+      <img src="./srv.jfif" alt="Contemporary Estate" class="mansion-img">
+      <div class="mansion-overlay-card">
+        <span class="mansion-tag">Price Reduced</span>
+        <span class="mansion-price">$15,200,000</span>
+        <h3 class="mansion-title">Sunset Ridge Villa</h3>
+        <p class="mansion-location">Beverly Hills, CA</p>
+        <div class="mansion-details">
+          <span>🛏️ 8 Beds</span>
+          <span>🛁 10 Baths</span>
+          <span>📐 16,100 sqft</span>
+        </div>
+        <a href="#view" class="mansion-btn">Explore Estate</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* Layout Base & Section Setup */
+  .luxury-homepage-hero {
+    background: #0f141c; /* Luxury deep midnight background */
+    padding: 80px 40px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #fff;
+    min-height: 100vh;
+    box-sizing: border-box;
+  }
+
+  /* Centered Header Styles */
+  .hero-header-content {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+  }
+
+  .hero-subtitle {
+    color: #b7791f; /* Premium estate gold */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .hero-title {
+    font-size: 42px;
+    margin: 12px 0;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+
+  .hero-description {
+    color: #a0aec0;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  /* Responsive Card Layout Grid */
+  .mansion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  /* Floating Card Blueprint Wrapper */
+  .mansion-card {
+    position: relative;
+    height: 480px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  }
+
+  .mansion-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  .mansion-card:hover .mansion-img {
+    transform: scale(1.08);
+  }
+
+  /* Absolute Floating Info Overlays */
+  .mansion-overlay-card {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+  }
+
+  .mansion-tag {
+    display: inline-block;
+    background: #1a202c;
+    color: #fff;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+
+  .mansion-price {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    color: #b7791f;
+    margin-bottom: 4px;
+  }
+
+  .mansion-title {
+    margin: 0 0 4px 0;
+    font-size: 18px;
+    color: #1a202c;
+  }
+
+  .mansion-location {
+    color: #4a5568;
+    font-size: 13px;
+    margin: 0 0 12px 0;
+  }
+
+  .mansion-details {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #2d3748;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 10px;
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  .mansion-btn {
+    display: block;
+    text-align: center;
+    background: #1a202c;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+
+  .mansion-btn:hover {
+    background: #b7791f;
+  }
+
+  /* Responsive optimization for smaller tablets or phone displays */
+  @media (max-width: 768px) {
+    .luxury-homepage-hero {
+      padding: 40px 20px;
+    }
+    .hero-title {
+      font-size: 32px;
+    }
+    .mansion-card {
+      height: 420px;
+    }
+  }
+</style>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>DARWIN<span>ESTATES</span></h2>
+
+        <p>
+            Premium Mansions • Luxury Homes • Exceptional Living
+        </p>
+
+        <p>
+            © 2026 Darwin Estates. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    
+  </body>
+</html>

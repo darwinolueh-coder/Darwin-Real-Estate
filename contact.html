@@ -1,0 +1,320 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Darwin-Real-Estate</title>
+    <link rel="stylesheet" href="./css.css" />
+    <style>
+      /* Layout Base & Section Setup */
+      .luxury-contact-page {
+        background: #0f141c; /* Luxury deep midnight background */
+        padding: 80px 40px;
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        color: #fff;
+        min-height: 100vh;
+        box-sizing: border-box;
+      }
+
+      /* Centered Header Styles */
+      .contact-header-content {
+        text-align: center;
+        max-width: 700px;
+        margin: 0 auto 60px auto;
+      }
+
+      .contact-subtitle {
+        color: #b7791f; /* Premium estate gold */
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .contact-title {
+        font-size: 42px;
+        margin: 12px 0;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+      }
+
+      /* Grid Layout for Form & Info Details */
+      .contact-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        max-width: 1200px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      /* Left Side: Info Elements */
+      .contact-info-panel {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 30px;
+      }
+
+      .info-card {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        padding: 25px;
+      }
+
+      .info-card h3 {
+        color: #b7791f;
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-size: 18px;
+        letter-spacing: 0.5px;
+      }
+
+      .info-card p {
+        color: #a0aec0;
+        margin: 8px 0;
+        font-size: 16px;
+      }
+
+      .info-card a {
+        color: #fff;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .info-card a:hover {
+        color: #b7791f;
+      }
+
+      /* Embedded Map Framework Container */
+      .map-wrapper {
+        border-radius: 12px;
+        overflow: hidden;
+        height: 250px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .map-wrapper iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      /* Right Side: Contact Form Blueprint Styles */
+      .contact-form-panel {
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-radius: 16px;
+        padding: 40px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        color: #1a202c;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-group label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #2d3748;
+      }
+
+      .form-control {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #e2e8f0;
+        background: #fff;
+        border-radius: 6px;
+        font-size: 14px;
+        color: #1a202c;
+        box-sizing: border-box;
+        transition: border-color 0.3s;
+      }
+
+      .form-control:focus {
+        outline: none;
+        border-color: #b7791f;
+      }
+
+      textarea.form-control {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .submit-btn {
+        display: block;
+        width: 100%;
+        background: #1a202c;
+        color: #fff;
+        padding: 14px;
+        border: none;
+        border-radius: 6px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: backgroun 0.3s;
+      }
+
+      .submit-btn:hover {
+        background: #b7791f;
+      }
+
+      /* Responsive configuration for smaller tablet & phone views */
+      @media (max-width: 768px) {
+        .luxury-contact-page {
+          padding: 40px 20px;
+        }
+        .contact-container {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .contact-title {
+          font-size: 32px;
+        }
+        .contact-form-panel {
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR -->
+    <nav>
+      <div class="logo">
+         <img src="./drwlogo.png" alt="Darwin Logo">
+      </div>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./production2.html">Products</a></li>
+        <li><a href="./call.html">Call Us</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+        <li><a href="./form2.html" class="btn">Sign In</a></li>
+      </ul>
+    </nav>
+
+    <!-- Elfsight Website Translator | Untitled Website Translator -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-69aae969-16c3-4c87-a3a6-d3bba503ec4b" data-elfsight-app-lazy></div>
+
+
+<!-- Elfsight AI Chatbot | Untitled AI Chatbot -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-271998be-26d8-4203-9def-3c39915a011d" data-elfsight-app-lazy></div>
+
+    <!-- MAIN CONTACT CONTENT -->
+    <section class="luxury-contact-page">
+      <div class="contact-header-content">
+        <span class="contact-subtitle">Get In Touch</span>
+        <h1 class="contact-title">Begin Your Journey</h1>
+      </div>
+
+      <div class="contact-container">
+        
+        <!-- LEFT SIDE: DIRECT CHANNELS & MAP -->
+        <div class="contact-info-panel">
+          
+          <div class="info-card">
+            <h3>Direct Inquiries</h3>
+            <p><strong>Email:</strong> <a href="mailto:darwin-Real-Estate@gmail.com">darwin-Real-Estate@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+234907345321">0907 345 321</a></p>
+          </div>
+
+          <div class="info-card">
+            <h3>Headquarters Location</h3>
+            <p>Darwin Estates Elite Lounge</p>
+            <p>Lekki Phase 1, Lagos, Nigeria</p>
+          </div>
+
+          <!-- Embedded Real Estate Map Component -->
+          <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.9620407990874!2d5.697611974354652!3d5.572630733483557!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104053da54358837%3A0x314a8218fa550f3d!2sNitech%20Academy!5e0!3m2!1sen!2sng!4v1787143305123!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: INTERACTIVE CUSTOMER INTAKE FORM -->
+        <div class="contact-form-panel">
+          <form id="estateContactForm">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" class="form-control" placeholder="John Doe" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientEmail">Email Address</label>
+              <input type="email" id="clientEmail" class="form-control" placeholder="johndoe@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone">Phone Number</label>
+              <input type="tel" id="clientPhone" class="form-control" placeholder="0800 000 0000" required />
+            </div>
+
+            <div class="form-group">
+              <label for="mansionInterest">Property Type of Interest</label>
+              <select id="mansionInterest" class="form-control">
+                <option value="luxury-mansion">Luxury Mansion Purchase</option>
+                <option value="modern-villa">Contemporary Villa Lease</option>
+                <option value="land-investment">Strategic Land Banking</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="clientMessage">Investment Requirements / Message</label>
+              <textarea id="clientMessage" class="form-control" placeholder="Tell us about your dream estate requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  
+
+    <script>
+      // Form interaction system setup
+      document.getElementById('estateContactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for contacting Darwin Estates! Our elite advisory team will reach out to you shortly.');
+        this.reset();
+      });
+    </script>
+  </body>
+</html>
+
+
+    
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>DARWIN<span>ESTATES</span></h2>
+
+        <p>
+            Premium Mansions • Luxury Homes • Exceptional Living
+        </p>
+
+        <p>
+            © 2026 Darwin Estates. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    
+
+
+
+
+</body>
+</html>  
